@@ -57,7 +57,7 @@ git branch --all
 # STEP 7
 ```
 git checkout master
-git merge <proj_branch> master
+git merge <proj_branch> master --allow-unrelated-histories
 
 git commit -m "<proj>"
 
