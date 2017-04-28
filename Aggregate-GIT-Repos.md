@@ -10,6 +10,7 @@ save .git files and subdirectory all other files
 
 ```
 mv <proj>/.git <proj_rename>/
+mv <proj>/.gitignore <proj_rename>/
 mv <proj>/ <proj_rename>/<proj>
 cd <proj_rename>
 git add .
