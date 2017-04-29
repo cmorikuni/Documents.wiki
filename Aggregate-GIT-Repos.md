@@ -29,24 +29,24 @@ git commit -m "delete me"
 ```
 
 # STEP 3
-```
-git branch clean
-git checkout clean
-```
+```git branch clean```
 
 # STEP 4
+```git checkout clean```
+
+# STEP 5
 ```
 git remote add <rm_proj> https://github.com/<user/company>/<proj>.git
 git fetch --all
 ```
 
-# STEP 5
+# STEP 6
 ```
 git branch <proj_branch> <rm_proj>/master
 git checkout <proj_branch>
 ```
 
-# STEP 6
+# STEP 7
 check branching and files
 
 ```
@@ -54,7 +54,7 @@ ls -la
 git branch --all
 ```
 
-# STEP 7
+# STEP 8
 ```
 git checkout master
 git merge <proj_branch> master --allow-unrelated-histories
@@ -69,4 +69,4 @@ git push -u origin <proj_branch>
 ```
 
 # FOR ALL OTHER BRANCHES
-repeat step 1, 3-7
+repeat step 1, 4-8
