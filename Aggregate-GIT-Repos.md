@@ -42,18 +42,9 @@ git fetch --all
 # STEP 6
 ```
 git branch <proj_branch> <rm_proj>/master
-git checkout <proj_branch>
 ```
 
 # STEP 7
-check branching and files
-
-```
-ls -la
-git branch --all
-```
-
-# STEP 8
 ```
 git checkout master
 git merge <proj_branch> master --allow-unrelated-histories
@@ -61,11 +52,10 @@ git merge <proj_branch> master --allow-unrelated-histories
 git commit -m "<proj>"
 
 git remote remove <rm_proj>
-git branch --all
 
 git push -u origin master
 git push -u origin <proj_branch>
 ```
 
 # FOR ALL OTHER BRANCHES
-repeat step 1, 4-8
+repeat step 1, 4-7
